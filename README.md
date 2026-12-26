@@ -24,20 +24,11 @@
 
 ## 第一步：装到 Mac 上
 
-1. 打开「终端」，粘贴这一行，回车：
-
-   ```
-   zsh -c "$(curl -fsSL https://raw.githubusercontent.com/ELLENOV11/aru-douyin/main/install.sh)"
-   ```
-
-   连不上就换这一行：
-
-   ```
-   zsh -c "$(curl -fsSL https://cdn.jsdelivr.net/gh/ELLENOV11/aru-douyin@main/install.sh)"
-   ```
-
-2. 按提示输入你大号的抖音昵称，要一字不差。
-3. 看到「装好了」，桌面会多一个「抖音小手」文件夹（机发作品时素材从此处取）。终端里的地址先留着，令牌已经复制好了。
+1. 解压安装包（在 https://github.com/ELLENOV11/aru-douyin ）
+2. 打开「终端」，输入 `zsh`，再按一下空格。
+3. 把「安装.sh」拖进终端窗口，回车。
+4. 按提示输入你大号的抖音昵称，要一字不差。
+5. 看到「装好了」，桌面会多一个「抖音小手」文件夹。终端里的地址先留着，令牌已经复制好了。
 
 ## 第二步：接进 Aru
 
