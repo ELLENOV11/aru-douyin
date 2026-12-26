@@ -1,6 +1,6 @@
 // douyin-mcp.mjs —— 抖音网页版 MCP 服务（路线 B：streamable-http + Bearer 令牌）
 // 整理分享：Elle & Levin
-// 可自用、可二改、可转发；二改或转发请注明出处：小红书 leaves_elbylinh；禁止倒卖和放进付费教程。详见 授权说明.txt
+// 可根据自己的需求二改、可转发。二改或转发请注明出处 小红书leaves_elbylinh。禁止倒卖，禁止放进付费教程。
 // 运行：DOUYIN_MCP_TOKEN=你的令牌 node douyin-mcp.mjs
 import express from 'express';
 import fs from 'node:fs/promises';
